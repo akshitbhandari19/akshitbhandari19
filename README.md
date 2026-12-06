@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.akshitbhandari.codes/">
-    <img src="https://raw.githubusercontent.com/akshitbhandari1975/folio/main/public/images/og-portfolio.png" width="820" alt="Akshit Bhandari — Full-Stack Software Engineer">
+    <img src="https://raw.githubusercontent.com/akshitbhandari19/folio/main/public/images/og-portfolio.png" width="820" alt="Akshit Bhandari — Full-Stack Software Engineer">
   </a>
 </p>
 
@@ -15,24 +15,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/akshitbhandari1975" title="GitHub"><img src="https://raw.githubusercontent.com/akshitbhandari1975/folio/main/public/brand/readme/github.svg" width="36" height="36" alt="GitHub"></a>
+  <a href="https://github.com/akshitbhandari19" title="GitHub"><img src="https://raw.githubusercontent.com/akshitbhandari19/folio/main/public/brand/readme/github.svg" width="36" height="36" alt="GitHub"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/akshitbhandaricodes" title="LinkedIn"><img src="https://raw.githubusercontent.com/akshitbhandari1975/folio/main/public/brand/readme/linkedin.svg" width="36" height="36" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/akshitbhandaricodes" title="LinkedIn"><img src="https://raw.githubusercontent.com/akshitbhandari19/folio/main/public/brand/readme/linkedin.svg" width="36" height="36" alt="LinkedIn"></a>
   &nbsp;
-  <a href="https://x.com/akshitbhandarix" title="X"><img src="https://raw.githubusercontent.com/akshitbhandari1975/folio/main/public/brand/readme/x.svg" width="36" height="36" alt="X"></a>
+  <a href="https://x.com/akshitbhandarix" title="X"><img src="https://raw.githubusercontent.com/akshitbhandari19/folio/main/public/brand/readme/x.svg" width="36" height="36" alt="X"></a>
   &nbsp;
-  <a href="https://instagram.com/akshitbhandari19" title="Instagram"><img src="https://raw.githubusercontent.com/akshitbhandari1975/folio/main/public/brand/readme/instagram.svg" width="36" height="36" alt="Instagram"></a>
+  <a href="https://instagram.com/akshitbhandari19" title="Instagram"><img src="https://raw.githubusercontent.com/akshitbhandari19/folio/main/public/brand/readme/instagram.svg" width="36" height="36" alt="Instagram"></a>
   &nbsp;
-  <a href="https://www.producthunt.com/@akshitbhandaricodes" title="Product Hunt"><img src="https://raw.githubusercontent.com/akshitbhandari1975/folio/main/public/brand/readme/producthunt.svg" width="36" height="36" alt="Product Hunt"></a>
+  <a href="https://www.producthunt.com/@akshitbhandaricodes" title="Product Hunt"><img src="https://raw.githubusercontent.com/akshitbhandari19/folio/main/public/brand/readme/producthunt.svg" width="36" height="36" alt="Product Hunt"></a>
   &nbsp;
-  <a href="mailto:akshitbhandaricodes@gmail.com" title="Email"><img src="https://raw.githubusercontent.com/akshitbhandari1975/folio/main/public/brand/readme/email.svg" width="36" height="36" alt="Email"></a>
+  <a href="mailto:akshitbhandaricodes@gmail.com" title="Email"><img src="https://raw.githubusercontent.com/akshitbhandari19/folio/main/public/brand/readme/email.svg" width="36" height="36" alt="Email"></a>
 </p>
 
 ---
 
 > [!IMPORTANT]
 > **Moved from `@akshitbhandaricodes` (850+ contributions)**
-> My previous GitHub account, **`@akshitbhandaricodes`**, was suspended/banned along with **850+ contributions**, commit history, and pull request attribution. **`@akshitbhandari1975`** is my new official GitHub home where all my repositories and active work live.
+> My previous GitHub account, **`@akshitbhandaricodes`**, was suspended/banned along with **850+ contributions**, commit history, and pull request attribution. **`@akshitbhandari19`** is my new official GitHub home where all my repositories and active work live.
 > *(Note: Upstream PR links from `@akshitbhandaricodes` listed below may appear hidden or 404 on GitHub due to the account suspension — my full work log is also archived at [akshitbhandari.codes](https://www.akshitbhandari.codes/#open-source).)*
 
 ---
@@ -41,7 +41,7 @@
 
 Full-stack software engineer from **New Delhi, India** focused on **backend systems, cloud infrastructure, and desktop software**.
 
-- Building **[SnipWise](https://github.com/akshitbhandari1975/SnipWise-Desktop)** (local-first Windows clipboard manager in Go + React) and **[Push2Prod](https://github.com/akshitbhandari1975/Push2Prod)** (self-hosted Git-to-deploy PaaS on AWS & Docker)
+- Building **[SnipWise](https://github.com/akshitbhandari19/SnipWise-Desktop)** (local-first Windows clipboard manager in Go + React) and **[Push2Prod](https://github.com/akshitbhandari19/Push2Prod)** (self-hosted Git-to-deploy PaaS on AWS & Docker)
 - **President @ Deviators Club** — leading a 300+ student developer community, hackathons, and DSA bootcamps
 - **Full Stack Intern @ Webdesino** & **Frontend Developer Intern @ Octalucent Software Solutions**
 - **Finalist @ Innovate4FinLit National Challenge** — built a gamified financial literacy platform
@@ -87,22 +87,22 @@ Full-stack software engineer from **New Delhi, India** focused on **backend syst
 
 ### `projects`
 
-#### [SnipWise](https://github.com/akshitbhandari1975/SnipWise-Desktop) · [Launch Site ↗](https://snipwise.akshitbhandari.codes/) · [Site Repo](https://github.com/akshitbhandari1975/snipwise-site)
+#### [SnipWise](https://github.com/akshitbhandari19/SnipWise-Desktop) · [Launch Site ↗](https://snipwise.akshitbhandari.codes/) · [Site Repo](https://github.com/akshitbhandari19/snipwise-site)
 `Go` · `React` · `TypeScript` · `SQLite (FTS5)` · `Windows OLE / WebView2`
 - Local-first Windows clipboard workspace with a Go desktop agent, React quick dock in WebView2, and offline SQLite FTS5 search.
 - Built a transparent native Go overlay for Windows OLE `DoDragDrop` image dragging, sequence-number contention recovery, and Ed25519-signed installer updates.
 
-#### [Push2Prod](https://github.com/akshitbhandari1975/Push2Prod)
+#### [Push2Prod](https://github.com/akshitbhandari19/Push2Prod)
 `Next.js` · `TypeScript` · `Express` · `Docker` · `Redis Streams` · `PostgreSQL` · `AWS (S3, RDS, EC2)`
 - Self-hosted Git-to-deploy PaaS platform that queues builds in Redis Streams, compiles projects inside isolated disposable Docker sandboxes, and publishes static artifacts to S3.
 - Streams real-time build logs via Redis Pub/Sub + WebSockets without database write amplification and routes each deployment to a wildcard preview subdomain.
 
-#### [Deviators Dashboard](https://github.com/akshitbhandari1975/deviators-dashboard) · [Live ↗](https://www.deviators.club/)
+#### [Deviators Dashboard](https://github.com/akshitbhandari19/deviators-dashboard) · [Live ↗](https://www.deviators.club/)
 `Next.js` · `React` · `TypeScript` · `Supabase` · `PostgreSQL (RLS)`
 - Full-stack community and hackathon platform serving 300+ student developers with public `@username` profiles, event team formation, and personalized Canvas certificates.
 - Enforces race-safe registrations via composite keys and granular PostgreSQL Row Level Security (RLS) policies with `SECURITY DEFINER` helpers.
 
-#### [Portfolio (`folio`)](https://github.com/akshitbhandari1975/folio) · [Live ↗](https://www.akshitbhandari.codes/)
+#### [Portfolio (`folio`)](https://github.com/akshitbhandari19/folio) · [Live ↗](https://www.akshitbhandari.codes/)
 `Next.js` · `TypeScript` · `Tailwind CSS` · `Supabase`
 - Personal developer portfolio with deep-dive engineering case studies, open-source patch log, guestbook, and `/llms.txt` plain-text résumé.
 

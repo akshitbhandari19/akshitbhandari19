@@ -33,7 +33,7 @@
 > [!IMPORTANT]
 > **Moved from `@akshitbhandaricodes` (850+ contributions)**
 > My previous GitHub account, **`@akshitbhandaricodes`**, was suspended/banned along with **850+ contributions**, commit history, and pull request attribution. **`@akshitbhandari19`** is my new official GitHub home where all my repositories and active work live.
-> *(Note: Upstream PR links from `@akshitbhandaricodes` listed below may appear hidden or 404 on GitHub due to the account suspension — my full work log is also archived at [akshitbhandari.codes](https://www.akshitbhandari.codes/#open-source).)*
+> *(Note: Direct PR links from `@akshitbhandaricodes` are omitted since GitHub hides/404s PRs from suspended accounts — my full work log is archived at [akshitbhandari.codes](https://www.akshitbhandari.codes/#open-source).)*
 
 ---
 
@@ -52,35 +52,35 @@ Full-stack software engineer from **New Delhi, India** focused on **backend syst
 
 <p>
   <a href="https://github.com/Noveum/orbit"><strong>Noveum/orbit</strong></a> · <code>realtime task manager</code><br>
-  <a href="https://github.com/Noveum/orbit/pull/379">#379</a>: Detect duplicate issues via trigram matching <img src="https://img.shields.io/badge/merged-8957e5?style=flat" alt="merged" align="absmiddle"><br>
-  <a href="https://github.com/Noveum/orbit/pull/372">#372</a>: Add workspace updates feed and document project health <img src="https://img.shields.io/badge/merged-8957e5?style=flat" alt="merged" align="absmiddle">
+  #379: Detect duplicate issues via trigram matching <img src="https://img.shields.io/badge/merged-8957e5?style=flat" alt="merged" align="absmiddle"><br>
+  #372: Add workspace updates feed and document project health <img src="https://img.shields.io/badge/merged-8957e5?style=flat" alt="merged" align="absmiddle">
 </p>
 
 <p>
   <a href="https://github.com/Noveum/noveum-trace"><strong>Noveum/noveum-trace</strong></a> · <code>tracing SDK</code><br>
-  <a href="https://github.com/Noveum/noveum-trace/pull/86">#86</a>: Align GenAI semantic conventions with OpenTelemetry <img src="https://img.shields.io/badge/open-238636?style=flat" alt="open" align="absmiddle">
+  #86: Align GenAI semantic conventions with OpenTelemetry <img src="https://img.shields.io/badge/open-238636?style=flat" alt="open" align="absmiddle">
 </p>
 
 <p>
   <a href="https://github.com/open-telemetry/opentelemetry-js"><strong>open-telemetry/opentelemetry-js</strong></a><br>
-  <a href="https://github.com/open-telemetry/opentelemetry-js/pull/6885">#6885</a>: Add experimental advisory attributes support for metrics <img src="https://img.shields.io/badge/open-238636?style=flat" alt="open" align="absmiddle"><br>
-  <a href="https://github.com/open-telemetry/opentelemetry-js/pull/6884">#6884</a>: Drop stale async metric attribute sets <img src="https://img.shields.io/badge/open-238636?style=flat" alt="open" align="absmiddle"><br>
-  <a href="https://github.com/open-telemetry/opentelemetry-js/pull/6878">#6878</a>: Replace browser fields with conditional exports <img src="https://img.shields.io/badge/closed-6e7681?style=flat" alt="closed" align="absmiddle">
+  #6885: Add experimental advisory attributes support for metrics <img src="https://img.shields.io/badge/open-238636?style=flat" alt="open" align="absmiddle"><br>
+  #6884: Drop stale async metric attribute sets <img src="https://img.shields.io/badge/open-238636?style=flat" alt="open" align="absmiddle"><br>
+  #6878: Replace browser fields with conditional exports <img src="https://img.shields.io/badge/closed-6e7681?style=flat" alt="closed" align="absmiddle">
 </p>
 
 <p>
   <a href="https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation"><strong>open-telemetry/opentelemetry-go-compile-instrumentation</strong></a><br>
-  <a href="https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/800">#800</a>: Cover instrumentation env var filtering <img src="https://img.shields.io/badge/merged-8957e5?style=flat" alt="merged" align="absmiddle">
+  #800: Cover instrumentation env var filtering <img src="https://img.shields.io/badge/merged-8957e5?style=flat" alt="merged" align="absmiddle">
 </p>
 
 <p>
   <a href="https://github.com/kyverno/kyverno"><strong>kyverno/kyverno</strong></a> · <code>Policy as Code</code><br>
-  <a href="https://github.com/kyverno/kyverno/pull/16480">#16480</a>: Use secret informer cache for IVPOL <img src="https://img.shields.io/badge/closed-6e7681?style=flat" alt="closed" align="absmiddle">
+  #16480: Use secret informer cache for IVPOL <img src="https://img.shields.io/badge/closed-6e7681?style=flat" alt="closed" align="absmiddle">
 </p>
 
 <p>
   <a href="https://github.com/kyverno/sdk"><strong>kyverno/sdk</strong></a><br>
-  <a href="https://github.com/kyverno/sdk/pull/129">#129</a>: Preserve HTTP context type after Client in CEL <img src="https://img.shields.io/badge/open-238636?style=flat" alt="open" align="absmiddle">
+  #129: Preserve HTTP context type after Client in CEL <img src="https://img.shields.io/badge/open-238636?style=flat" alt="open" align="absmiddle">
 </p>
 
 ---
